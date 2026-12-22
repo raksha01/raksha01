@@ -10,7 +10,7 @@
 
 - 👯 I’m looking to collaborate on **API Testing, Selenium**
 
-- 👨‍💻 All of my projects are available at [AppStore, PlayStore and MI Store](AppStore, PlayStore and MI Store)
+- 👨‍💻 All of my projects are available at AppStore, PlayStore and MI Store
 
 - 💬 Ask me about **Manual QA, Games Engineering, BE Testing**
 
