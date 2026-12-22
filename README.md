@@ -3,12 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=raksha01&label=Profile%20views&color=0e75b6&style=flat" alt="raksha01" /> </p>
 
-<p align="left">
-  <a href="https://github.com/raksha01">
-    <img src="https://gitshine.com/trophy?username=raksha01"
-         alt="GitHub Profile Trophies" />
-  </a>
-</p>
+
 - 🔭 I’m currently working on [iOS and Android Apps](https://play.google.com/store/apps/details?id=com.mpl.androidapp.cash&pcampaignid=web_share AND https://apps.apple.com/in/app/rummy-by-mpl-play-card-game/id6504523105)
 
 - 🌱 I’m currently learning **Automation Frameworks**
