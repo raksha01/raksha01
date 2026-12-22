@@ -16,7 +16,7 @@
 
 - 📫 How to reach me **rakshacs0033@gmail.com**
 
-- 📄 Know about my experiences [https://docs.google.com/document/d/1ZD3qfeSbv94nq1_Y5BpGYdKUvMkj4x9WZEXbHfG8DFk/edit?tab=t.0](https://docs.google.com/document/d/1ZD3qfeSbv94nq1_Y5BpGYdKUvMkj4x9WZEXbHfG8DFk/edit?tab=t.0)
+- 📄 Know about my experiences [https://drive.google.com/file/d/19oE-edKpL_DAIvoP5-0G9LnliFHIzdC2/view?usp=sharing](https://drive.google.com/file/d/19oE-edKpL_DAIvoP5-0G9LnliFHIzdC2/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
